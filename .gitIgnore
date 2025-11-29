@@ -1,0 +1,19 @@
+# Environment & Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# Input files (optional)
+input/*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+server/client_secret.json
